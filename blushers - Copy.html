@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .black-bar {
+    background-color: black  ;
+    height: 60px;
+    width: 100vw;
+    color: rgb(255, 255, 255);
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* ال جاب الي بين كل كلمه*/
+    position: fixed; /* دا علشان اخلي الشريط الاسود ثابت لما اتحرك يمين*/
+  }
+
+  .black-bar span {
+    font-weight: bold;
+    font-size: 18px;
+    pointer-events: none; /* يخلي العنصر مش قابل للضغط */
+  }
+  body {
+    margin:0;/* تبقي لازقة فوق*/
+    font-family: 'Times New Roman', Times, serif;
+   
+  }
+  .products {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  
+
+  }
+
+  .product-card {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-top: 200px;
+  
+  }
+
+  .product-card img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .brand {
+    color: #000000;
+    font-size: 16px;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+
+  .product-name {
+    font-weight: bold;
+    margin-top: 5px;
+  }
+
+  .price-container {
+    display: flex;
+   
+    margin-top: 15px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .price {
+    font-weight: bold;
+  }
+
+  .old-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 13px;
+  }
+
+  .add-btn {
+    margin-top: 15px;
+    padding: 8px 16px;
+    border: 1px solid #000;
+    border-radius: 25px;
+    background-color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  .add-btn:hover {
+    background-color: #000;
+    color: #fff;}
+  </style>
+</head>
+<body>
+    <div class="black-bar">
+        <span>New</span>
+        <span>Brands</span>
+        <span>Makeup</span>
+        <span>Beauty</span>
+        <span>Sale & Offers</span>
+        <span>Fragrance</span>
+        <span>Tools & Brushes</span>
+        <span>Gifts & Gift Cards</span>
+        <span>Mini Size</span>
+        <span>Beauty Under $20</span>
+        <span>Beauty above $100</span>
+        <span>🛒</span>
+      </div>
+    <div class="products">
+        
+        <!-- Product 1 -->
+        <div class="product-card">
+          <img src="blusher/WhatsApp Image 2025-04-30 at 00.03.10_20380c3e.jpg" alt="Lip Oil">
+          <div class="brand">Saie  <br>"Demy+Smooth" </div>
+          <div class="product-name">Blusher</div>
+          <button class="add-btn">Add To Cart</button>
+          <div class="price-container">
+            <div class="price">EGP 200.00</div>
+          </div>
+        </div>
+    <div class="products">
+
+        <!-- Product 1 -->
+        <div class="product-card">
+          <img src="blusher/WhatsApp Image 2025-04-30 at 00.03.10_7eccf4f4.jpg" alt="Lip Oil">
+          <div class="brand">Glarins <br> "New Shade "</div>
+          <div class="product-name">Blusher</div>
+          <button class="add-btn">Add To Cart</button>
+          <div class="price-container">
+            <div class="price">EGP 300.00</div>
+          </div>
+        </div>
+
+    <div class="products">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <img src="blusher/WhatsApp Image 2025-04-30 at 00.03.10_5d298726.jpg" alt="Lip Oil">
+          <div class="brand">Sephora<br> "waterproof"</div>
+          <div class="product-name">Blusher</div>
+          <button class="add-btn">Add To Cart</button>
+          <div class="price-container">
+            <div class="price">EGP 550.00</div>
+          </div>
+        </div>
+    <div class="products">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <img src="blusher/WhatsApp Image 2025-04-30 at 00.03.09_ff807a6a.jpg" alt="Lip Oil">
+          <div class="brand">Charlotte Turbli <br> "Matte"</div>
+          <div class="product-name">Blusher</div>
+          <button class="add-btn">Add To Cart</button>
+          <div class="price-container">
+            <div class="price">EGP 700.00</div>
+          </div>
+        </div>
+    <div class="products">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <img src="blusher/WhatsApp Image 2025-04-30 at 00.03.08_df800b1e.jpg" alt="Lip Oil">
+          <div class="brand">Elif Sinclair <br>"Flawless Touch"</div>
+          <div class="product-name">Blusher</div>
+          <button class="add-btn">Add To Cart</button>
+          <div class="price-container">
+            <div class="price">EGP 1000.00</div>
+          </div>
+        </div>
+</body>
+</html>

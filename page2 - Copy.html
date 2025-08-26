@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    
+    .button-container {
+      display:inline-flex;
+      justify-content: center;
+      gap: 30px; /* space between buttons */
+      margin-top: 200px;
+      overflow-x: scroll
+    }
+
+    .image-button {
+      text-align: center;
+      text-decoration: none;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    .image-button img {
+      width: 250px;
+      height: auto;
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+
+    .image-button span {
+      display: block;
+      margin-top: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      color: rgb(0, 0, 0);
+    }
+
+    .image-button:hover span {
+      color: #c97d96;
+    }
+    body {
+      margin: 0;
+      font-family: 'Times New Roman', Times, serif;
+    }
+
+    .black-bar {
+      background-color: black  ;
+      height: 60px;
+      width: 100vw;
+      color: rgb(255, 255, 255);
+      padding: 10px 0;
+      display: flex;
+      justify-content: center;
+      gap: 30px; /* ال جاب الي بين كل كلمه*/
+      position: fixed; /* دا علشان اخلي الشريط الاسود ثابت لما اتحرك يمين*/
+    }
+
+    .black-bar span {
+      font-weight: bold;
+      font-size: 18px;
+      pointer-events: none; /* يخلي العنصر مش قابل للضغط */
+    }
+    .image-button:hover img {
+        transform: scale(1.05);
+      } /* تخلي الصورة ترقص */
+    </style>
+</head>
+<body>
+    <div class="black-bar">
+        <span>New</span>
+        <span>Brands</span>
+        <span>Makeup</span>
+        <span>Beauty</span>
+        <span>Sale & Offers</span>
+        <span>Fragrance</span>
+        <span>Tools & Brushes</span>
+        <span>Gifts & Gift Cards</span>
+        <span>Mini Size</span>
+        <span>Beauty Under $20</span>
+        <span>Beauty above $100</span>
+        <span>🛒</span>
+      </div>
+  <div class="button-container">
+   
+    </a>
+    <a href="page3.html" class="image-button">
+      <img src="c75c766454202c9b85182cf19ba55ad2.jpg" alt="Button 1">
+      <span>NEW OFFERS ▸</span>
+    </a>
+    <a href="FOUNDATIONS.html" class="image-button">
+      <img src="49c90e36923af30eb92b38c949333ddf.jpg" alt="Button 2">
+      <span>FOUNDATIONS ▸</span>
+    </a>
+    <a href="CONCEALERS.html" class="image-button">
+      <img src="484787ff9fe3d6ac7476f93a9f736f74.jpg" alt="Button 3">
+      <span>CONCEALER▸</span>
+    </a>
+    <a href="mascaras.html" class="image-button">
+      <img src="5feb7e7a6557c3a67580b9b40fdc13bd.jpg" alt="Button 6">
+      <span>MASCARAS ▸</span>
+    </a>
+    <a href="lipglossess.html" class="image-button">
+      <img src="bbaa71c1591759bf2603e90d8382f82c.jpg" alt="Button 7">
+      <span> LIP GLOSSES ▸</span>
+    </a>
+    <a href="highlighterss.html" class="image-button">
+      <img src="4e23181c06c96565f18150f929e3cd28 (1).jpg" alt="Button 7">
+      <span>HIGHLIGHTERS▸</span>
+    </a>
+    <a href="eyeshadows.html" class="image-button">
+      <img src="47d0cb226d3940c9eac9ca6538309caa.jpg" alt="Button 7">
+      <span> EYESHADOWS ▸</span>
+    </a>
+    <a href="blushers.html" class="image-button">
+      <img src="784c688a5e797739ae334c295ff74219.jpg" alt="Button 7">
+      <span>BLUSHERS▸</span>
+    </a>
+  
+
+  </div>
+ 
+</body>
+</html>

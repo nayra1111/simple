@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+   
+  .black-bar {
+    background-color: black  ;
+    height: 60px;
+    width: 100vw;
+    color: white;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* ال جاب الي بين كل كلمه*/
+    position: fixed; /* دا علشان اخلي الشريط الاسود ثابت لما اتحرك يمين*/
+  }
+
+  .black-bar span {
+    font-weight: bold;
+    font-size: 18px;
+    pointer-events: none; /* يخلي العنصر مش قابل للضغط */
+  }
+         body {
+      margin: 0;/* تبقي لازقة فوق*/
+      font-family: 'Times New Roman', Times, serif;
+     ;
+    }
+    .video-row {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .video-box {
+      width: 320px;
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .video-box video {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .video-title {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .video-button {
+      margin-top: 70px;
+      padding: 10px 20px;
+      background-color: #ffc5c5;
+      color: rgb(255, 255, 255);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-family: 'Times New Roman', Times, serif;
+      font-weight: bold;
+      font-size: 30px;
+    }
+
+    .video-button:hover {
+      background-color: #000000;
+    }
+
+    </style>
+</head>
+<body>
+    <div class="black-bar">
+        <span>New</span>
+        <span>Brands</span>
+        <span>Makeup</span>
+        <span>Beauty</span>
+        <span>Sale & Offers</span>
+        <span>Fragrance</span>
+        <span>Tools & Brushes</span>
+        <span>Gifts & Gift Cards</span>
+        <span>Mini Size</span>
+        <span>Beauty Under $20</span>
+        <span>Beauty above $100</span>
+        <span>🛒</span>
+    </div>
+    <div class="video-row">
+        <div class="video-box">
+    <video autoplay muted loop src="vid1.mp4" controls></video>
+   <button class="video-button" onclick="location.href='page4.html'">ADD TO CART </button></div>
+
+   <div class="video-box">
+    <video autoplay muted loop src="c:\Users\CompuMall\Videos\Screen Recordings\Screen Recording 2025-04-30 011159.mp4" controls></video>
+    <button class="video-button" onclick="location.href='page4.html'">ADD TO CART </button></div>
+
+   <div class="video-box">
+    <video autoplay muted loop src="4.mp4" controls></video>
+    <button class="video-button" onclick="location.href='page4.html'">ADD TO CART</button></div>
+  
+    </div>
+ 
+
+</body>
+</html>
